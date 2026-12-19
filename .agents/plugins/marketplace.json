@@ -1,0 +1,16 @@
+{
+	"name": "pr-watcher",
+	"interface": {
+		"displayName": "pr-watcher",
+		"shortDescription": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge."
+	},
+	"plugins": [
+		{
+			"name": "pr-watcher",
+			"source": {
+				"source": "local",
+				"path": "./distributions/codex"
+			}
+		}
+	]
+}

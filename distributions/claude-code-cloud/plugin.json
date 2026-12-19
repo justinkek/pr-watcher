@@ -1,0 +1,23 @@
+{
+	"name": "pr-watcher",
+	"version": "0.1.0",
+	"description": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge.",
+	"author": {
+		"name": "Justin Kek",
+		"email": "57725347+justinkek@users.noreply.github.com"
+	},
+	"license": "MIT",
+	"repository": "justinkek/pr-watcher",
+	"ai-plugin-sdk": {
+		"version": "0.15.1"
+	},
+	"ships": [
+		"rules",
+		"scripts"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		]
+	}
+}

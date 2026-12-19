@@ -1,0 +1,10 @@
+{
+	"name": "pr-watcher",
+	"version": "0.1.0",
+	"description": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge.",
+	"hooks": "./hooks/hooks.json",
+	"interface": {
+		"displayName": null,
+		"shortDescription": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge."
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "pr-watcher",
+	"description": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge.",
+	"owner": {
+		"name": "Justin Kek",
+		"email": "57725347+justinkek@users.noreply.github.com"
+	},
+	"plugins": [
+		{
+			"name": "pr-watcher",
+			"source": "./distributions/claude",
+			"description": "Watch a pull request in the background and be told about each new comment, finished check, merge conflict, fall behind its base, or merge."
+		}
+	]
+}
